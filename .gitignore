@@ -1,0 +1,13 @@
+#Neovim swap/backup files
+*.swp
+*.swo
+*.tmp
+
+#Plugin manages
+plugged/
+pack/
+lazy-lock.json
+
+#Cahces
+.cache/
+mason/
